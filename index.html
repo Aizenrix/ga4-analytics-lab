@@ -1,7 +1,16 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <!-- На занятии вставьте Google Tag сразу после открывающего head. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5LLB3RGRD0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    const analyticsOptions = new URLSearchParams(location.search).has('ga_debug')
+      ? { debug_mode: true }
+      : {};
+    gtag('config', 'G-5LLB3RGRD0', analyticsOptions);
+  </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Учебная лаборатория веб-аналитики: страницы, переходы и события.">
